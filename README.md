@@ -19,6 +19,8 @@
 | 🔀 | **[dispatch](plugins/dispatch)** | Your biggest model is doing grep. | Simple jobs get handed to a Haiku worker automatically. ~20x cheaper on the grunt work; hard problems stay where they are. |
 | 📝 | **[nutshell](plugins/nutshell)** | Walls of text. | Long replies end with a 1–3 line TL;DR. Short ones are left alone. |
 
+> **Running a Claude Code version with mods?** Try **[dispatch-pro](https://github.com/wphillippay-sys/dispatch-pro)**, the upgraded dispatch. Instead of asking your main model to delegate, it answers simple prompts with a fresh Haiku worker directly, so your main model never gets called or rereads the chat.
+
 ## Install
 
 ```bash
