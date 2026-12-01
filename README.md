@@ -24,10 +24,10 @@
 ```bash
 claude plugin marketplace add wphillippay-sys/claude-code-mods
 
-claude plugin install bouncer@wilder-mods
-claude plugin install burnrate@wilder-mods
-claude plugin install dispatch@wilder-mods
-claude plugin install nutshell@wilder-mods
+claude plugin install bouncer@cc-mods
+claude plugin install burnrate@cc-mods
+claude plugin install dispatch@cc-mods
+claude plugin install nutshell@cc-mods
 ```
 
 Take all four or just the ones you want. Each one works on its own. Inside a session, `/plugin` does the same thing with a menu.

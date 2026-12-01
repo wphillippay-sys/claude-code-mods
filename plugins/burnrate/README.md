@@ -22,7 +22,7 @@ Claude Code already records every model call in your session transcript. `burnra
 
 ```bash
 claude plugin marketplace add wphillippay-sys/claude-code-mods
-claude plugin install burnrate@wilder-mods
+claude plugin install burnrate@cc-mods
 ```
 
 Needs `python3`.

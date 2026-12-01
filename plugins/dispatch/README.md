@@ -21,7 +21,7 @@ Haiku 5.5 is $0.10/$0.50 per million tokens against Sonnet 5.5's $2/$10 — rout
 
 ```bash
 claude plugin marketplace add wphillippay-sys/claude-code-mods
-claude plugin install dispatch@wilder-mods
+claude plugin install dispatch@cc-mods
 ```
 
 Needs `python3`.

@@ -1,5 +1,5 @@
 {
-  "name": "wilder-mods",
+  "name": "cc-mods",
   "description": "Small, sharp Claude Code plugins: hard rules, cost checks, model routing, TL;DRs.",
   "owner": { "name": "wphillippay-sys" },
   "plugins": [

@@ -16,7 +16,7 @@ Telling Claude "never force push" in a prompt or a CLAUDE.md works until it does
 
 ```bash
 claude plugin marketplace add wphillippay-sys/claude-code-mods
-claude plugin install bouncer@wilder-mods
+claude plugin install bouncer@cc-mods
 ```
 
 Needs `python3` (preinstalled on macOS and most Linux).

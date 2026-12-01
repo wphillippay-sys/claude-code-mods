@@ -15,7 +15,7 @@ When Claude finishes a long reply with no summary, `nutshell` nudges it once to 
 
 ```bash
 claude plugin marketplace add wphillippay-sys/claude-code-mods
-claude plugin install nutshell@wilder-mods
+claude plugin install nutshell@cc-mods
 ```
 
 Needs `python3`.
