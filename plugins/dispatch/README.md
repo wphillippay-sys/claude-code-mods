@@ -26,6 +26,14 @@ claude plugin install dispatch@cc-mods
 
 Needs `python3`.
 
+### If Claude says it won't spawn subagents
+
+Some Claude Code setups tell Claude not to start subagents unless you ask. dispatch only suggests; it can't grant that permission for you. Give it yourself once by adding a line to `~/.claude/CLAUDE.md`:
+
+```
+When dispatch suggests the dispatch:quick subagent, go ahead and use it.
+```
+
 ## Overrides
 
 - Start a prompt with `!big` to keep it on your main model.
