@@ -1,0 +1,21 @@
+{
+  "name": "bouncer",
+  "version": "0.1.0",
+  "description": "Rules Claude can't talk its way around. Write a rule once; every matching tool call gets blocked, sent to you for approval, or flagged.",
+  "author": {
+    "name": "wphillippay-sys"
+  },
+  "license": "MIT",
+  "keywords": [
+    "guardrails",
+    "hooks",
+    "safety",
+    "rules"
+  ],
+  "homepage": "https://github.com/wphillippay-sys/claude-code-mods/tree/main/plugins/bouncer",
+  "repository": "https://github.com/wphillippay-sys/claude-code-mods",
+  "icon": ".claude-plugin/icon.png",
+  "network": {
+    "hosts": []
+  }
+}

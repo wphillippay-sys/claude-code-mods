@@ -1,0 +1,12 @@
+{
+  "description": "Classify each prompt and route simple work to the Haiku worker",
+  "hooks": {
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          { "type": "command", "command": "python3 \"${CLAUDE_PLUGIN_ROOT}/scripts/dispatch.py\"", "timeout": 5 }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "name": "burnrate",
+  "version": "0.1.0",
+  "description": "Know what a session costs before it surprises you: live spend, budget warnings, and a scope check before big requests.",
+  "author": {
+    "name": "wphillippay-sys"
+  },
+  "license": "MIT",
+  "keywords": [
+    "cost",
+    "budget",
+    "tokens",
+    "usage"
+  ],
+  "homepage": "https://github.com/wphillippay-sys/claude-code-mods/tree/main/plugins/burnrate",
+  "repository": "https://github.com/wphillippay-sys/claude-code-mods",
+  "icon": ".claude-plugin/icon.png",
+  "network": {
+    "hosts": []
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "description": "Budget warnings and big-request scope checks on every prompt",
+  "hooks": {
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          { "type": "command", "command": "python3 \"${CLAUDE_PLUGIN_ROOT}/scripts/burnrate.py\" prompt", "timeout": 10 }
+        ]
+      }
+    ]
+  }
+}

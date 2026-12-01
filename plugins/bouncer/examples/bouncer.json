@@ -1,0 +1,40 @@
+{
+  "rules": [
+    {
+      "name": "No force pushes",
+      "tool": "Bash",
+      "match": "git\\s+push\\b.*(--force\\b|\\s-f\\b)",
+      "unless": "--force-with-lease",
+      "action": "block",
+      "message": "Use --force-with-lease, or open a PR."
+    },
+    {
+      "name": "Hands off secrets",
+      "path": ["**/.env", "**/.env.*", "**/*.pem", "**/id_rsa*"],
+      "unless": "\\.env\\.example$",
+      "action": "block",
+      "message": "Secrets files are off limits. Ask me to change them."
+    },
+    {
+      "name": "Migrations need sign-off",
+      "tool": "Edit|Write|MultiEdit",
+      "path": "**/migrations/**",
+      "action": "ask",
+      "message": "Database migrations are reviewed by a human."
+    },
+    {
+      "name": "This repo uses pnpm",
+      "tool": "Bash",
+      "match": "^\\s*(npm|yarn)\\s",
+      "action": "warn",
+      "message": "Use pnpm, not npm or yarn."
+    },
+    {
+      "name": "No rm -rf",
+      "tool": "Bash",
+      "match": "\\brm\\s+(-[a-zA-Z]*r[a-zA-Z]*f|-[a-zA-Z]*f[a-zA-Z]*r)\\b",
+      "action": "ask",
+      "message": "Recursive force-delete needs a human yes."
+    }
+  ]
+}

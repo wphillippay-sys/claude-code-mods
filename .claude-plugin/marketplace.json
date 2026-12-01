@@ -1,0 +1,11 @@
+{
+  "name": "wilder-mods",
+  "description": "Small, sharp Claude Code plugins: hard rules, cost checks, model routing, TL;DRs.",
+  "owner": { "name": "wphillippay-sys" },
+  "plugins": [
+    { "name": "bouncer",   "source": "./plugins/bouncer",   "description": "Rules Claude can't talk its way around: block, ask, or warn on any tool call." },
+    { "name": "burnrate",   "source": "./plugins/burnrate",   "description": "Live session spend, budget warnings, and a scope check before big requests." },
+    { "name": "dispatch", "source": "./plugins/dispatch", "description": "Simple jobs go to a Haiku worker automatically; hard ones stay on your main model." },
+    { "name": "nutshell",        "source": "./plugins/nutshell",        "description": "Long replies automatically end with a 1-3 line TL;DR." }
+  ]
+}

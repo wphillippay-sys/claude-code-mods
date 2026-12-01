@@ -1,0 +1,20 @@
+{
+  "description": "Enforce bouncer.json on every tool call and brief Claude at session start",
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "*",
+        "hooks": [
+          { "type": "command", "command": "python3 \"${CLAUDE_PLUGIN_ROOT}/scripts/bouncer.py\" pretooluse", "timeout": 10 }
+        ]
+      }
+    ],
+    "SessionStart": [
+      {
+        "hooks": [
+          { "type": "command", "command": "python3 \"${CLAUDE_PLUGIN_ROOT}/scripts/bouncer.py\" sessionstart", "timeout": 10 }
+        ]
+      }
+    ]
+  }
+}

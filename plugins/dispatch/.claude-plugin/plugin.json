@@ -1,0 +1,21 @@
+{
+  "name": "dispatch",
+  "version": "0.1.0",
+  "description": "Stop paying top-model prices for grunt work. Simple jobs get handed to a Haiku worker automatically; hard ones stay on your main model.",
+  "author": {
+    "name": "wphillippay-sys"
+  },
+  "license": "MIT",
+  "keywords": [
+    "cost",
+    "haiku",
+    "subagents",
+    "routing"
+  ],
+  "homepage": "https://github.com/wphillippay-sys/claude-code-mods/tree/main/plugins/dispatch",
+  "repository": "https://github.com/wphillippay-sys/claude-code-mods",
+  "icon": ".claude-plugin/icon.png",
+  "network": {
+    "hosts": []
+  }
+}
