@@ -9,7 +9,7 @@ Reads rules from ~/.claude/bouncer.json (yours, every project) and
   list          -> prints the active rules (used by /bouncer:list)
   check         -> dry-run a fake tool call from argv (for testing rules)
 
-Standard library only. Python 3.8+.
+Standard library only. Python 3.9+.
 """
 import json
 import os

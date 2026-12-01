@@ -13,7 +13,7 @@ Prices are API list prices. On a Pro/Max plan you don't pay per token, so read
 the numbers as "what this would cost on the API" - still the best gauge of how
 hard you're leaning on your limits.
 
-Standard library only. Python 3.8+.
+Standard library only. Python 3.9+.
 """
 import glob
 import json

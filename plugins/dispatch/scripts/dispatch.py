@@ -8,7 +8,7 @@ runs on Haiku. Hard or ambiguous prompts pass through untouched.
 Override per prompt: start it with "!big" to force the main model, or "!quick"
 to force Haiku. Config: ~/.claude/dispatch.json or .claude/dispatch.json
 
-Standard library only. Python 3.8+.
+Standard library only. Python 3.9+.
 """
 import json
 import os

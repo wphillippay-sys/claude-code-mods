@@ -8,7 +8,7 @@ Short replies, and replies that already have one, are left alone.
 Config: ~/.claude/nutshell.json or .claude/nutshell.json
   {"min_words": 250, "max_lines": 3, "enabled": true}
 
-Standard library only. Python 3.8+.
+Standard library only. Python 3.9+.
 """
 import json
 import os

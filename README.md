@@ -32,7 +32,7 @@ claude plugin install nutshell@wilder-mods
 
 Take all four or just the ones you want. Each one works on its own. Inside a session, `/plugin` does the same thing with a menu.
 
-**Requirements:** Claude Code, plus `python3` 3.8+ (already on macOS and most Linux). Zero third-party packages.
+**Requirements:** Claude Code, plus `python3` 3.9+ (already on macOS and most Linux). Zero third-party packages.
 
 ## A taste
 
